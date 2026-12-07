@@ -280,7 +280,7 @@ When a user selects a book:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Book-Recommendation-System-Using-Machine-Learning.git
+git clone https://github.com/simratkaur210555/Book-Recommendation-System-Using-Machine-Learning.git
 ```
 
 Navigate to the project directory:
